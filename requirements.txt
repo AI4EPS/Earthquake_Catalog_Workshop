@@ -1,0 +1,12 @@
+# Packages of notebooks/quakeflow.ipynb, pinned where a newer release renames or removes what the notebook uses.
+tensorflow==2.22.*
+tf_keras==2.22.*  # PhaseNet needs Keras 2; TensorFlow itself now brings Keras 3
+gmma==1.17.*
+adloc==1.2.*
+hyperdd==0.2.*
+pandas<4
+obspy
+cartopy
+fsspec
+s3fs
+ipykernel
