@@ -1,4 +1,4 @@
-# Packages of notebooks/quakeflow.ipynb, pinned where a newer release renames or removes what the notebook uses.
+# Packages of the QuakeFlow notebooks, pinned where a newer release renames or removes what they use.
 tensorflow==2.22.*
 tf_keras==2.22.*  # PhaseNet needs Keras 2; TensorFlow itself now brings Keras 3
 gmma==1.17.*
