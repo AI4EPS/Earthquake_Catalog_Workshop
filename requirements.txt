@@ -3,7 +3,7 @@ tensorflow==2.22.*
 tf_keras==2.22.*  # PhaseNet needs Keras 2; TensorFlow itself now brings Keras 3
 gmma==1.17.*
 adloc==1.2.*
-hyperdd==0.2.*
+hyperdd==0.3.*
 pandas<4
 obspy
 cartopy
